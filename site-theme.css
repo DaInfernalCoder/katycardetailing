@@ -1,0 +1,36 @@
+/* One header + one design across the whole site (home palette: ink, cream, gold; Fraunces + Work Sans) */
+:root{--ink:#241d12;--ink-soft:#3a2f1c;--cream:#f8f3e6;--white:#fffdf8;--gold:#c9922f;--gold-bright:#f3c463;--display:"Fraunces",Georgia,serif;--body:"Work Sans",Arial,sans-serif}
+.kh{position:sticky;top:0;z-index:60;background:rgba(248,243,230,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(36,29,18,.14);font-family:var(--body)}
+.kh *{box-sizing:border-box}
+.kh-in{max-width:1180px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.kh-brand{display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.08rem;letter-spacing:-.01em;line-height:1.1}
+.kh-brand img{width:40px;height:40px;border-radius:6px}
+.kh-nav{display:flex;align-items:center;gap:22px}
+.kh-nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem;display:inline-flex;align-items:center;min-height:44px}
+.kh-nav a:not(.kh-book):not(.kh-call):hover{color:var(--gold)}
+.kh-nav .kh-book{border:2px solid var(--ink);border-radius:999px;padding:0 18px;min-height:44px}
+.kh-nav .kh-book:hover{background:var(--ink);color:var(--cream)}
+.kh-nav .kh-call{background:var(--ink);color:var(--cream);border-radius:999px;padding:0 20px;font-family:"Space Mono",monospace;font-size:.88rem;letter-spacing:.01em}
+.kh-nav .kh-call:hover{background:var(--gold);color:var(--ink)}
+@media(max-width:860px){.kh-in{flex-wrap:wrap;padding:10px 16px;gap:6px 12px}.kh-nav{width:100%;justify-content:space-between;gap:10px}.kh-nav a{font-size:.88rem}.kh-nav .kh-book,.kh-nav .kh-call{padding:0 12px;min-height:40px;font-size:.8rem}.kh-brand{font-size:1rem}}
+@media(max-width:520px){.kh-nav a:not(.kh-book):not(.kh-call){font-size:.82rem}.kh-brand span{font-size:.95rem}}
+/* inner pages follow the home design */
+body{font-family:var(--body)}
+.pilot-hero h1,.pilot-section h2,.pilot-section h3,.pilot-cta h2,.service-cards h2{font-family:var(--display);font-weight:600;letter-spacing:-.02em}
+.pilot-hero h1{line-height:1.02}
+.eyebrow{font-family:"Space Mono",monospace;color:var(--gold);letter-spacing:.1em}
+.pilot-button,.pilot-call{background:var(--gold)!important;color:var(--ink)!important}
+.pilot-cta{background:var(--gold);color:var(--ink)}
+.pilot-cta .pilot-button{background:var(--ink)!important;color:var(--cream)!important}
+.pilot-cta .eyebrow{color:var(--ink)}
+.tone .eyebrow{color:var(--gold-bright)}
+.pilot-hero{background:radial-gradient(circle at 18% 24%,rgba(243,196,99,.28),transparent 30%),linear-gradient(112deg,var(--cream) 0 60%,#efe2c4 60% 100%)}
+/* shared footer + reviews in home palette */
+.portfolio-footer{background:var(--ink)!important;color:var(--cream)!important;font-family:var(--body)}
+.portfolio-footer__name{font-family:var(--display)!important}
+.portfolio-footer h2{color:var(--gold-bright)!important;font-family:var(--body)!important}
+.portfolio-footer address,.portfolio-footer a{color:#efe6d0!important}
+.portfolio-reviews{background:#f1e8d2!important;color:var(--ink)!important}
+.portfolio-reviews h2{color:var(--ink)!important;font-family:var(--display)!important}
+.portfolio-reviews__kicker{color:var(--gold)!important}
+.portfolio-reviews__intro,.portfolio-reviews__intro a{color:var(--ink-soft)!important}
