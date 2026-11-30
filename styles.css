@@ -323,7 +323,7 @@ h1 em, h2 em { color: var(--gold); font-style: italic; }
   inset: 0;
   background:
     linear-gradient(90deg, rgba(36, 29, 18, 0.95), rgba(36, 29, 18, 0.72)),
-    url("assets/process-truck.jpg") center 38% / cover;
+    url("assets/process-truck.webp") center 38% / cover;
   content: "";
 }
 .final-cta-glow { position: absolute; top: -20%; left: 30%; width: 2px; height: 145%; background: var(--gold-bright); box-shadow: 0 0 80px 25px rgba(243, 196, 99, 0.3); transform: rotate(24deg); }

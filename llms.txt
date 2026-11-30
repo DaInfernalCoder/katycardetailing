@@ -1,27 +1,31 @@
-# Katy Mobile Car Detailing Mobile Car Detailing Katy
+# Katy Mobile Car Detailing
+> Appointment-based mobile car detailing in Katy, Texas. We come to your home or workplace for interior details, exterior hand washes and headlight polishing.
 
-> Appointment-based mobile car detailing in Katy, Texas.
-
-## Primary pages
-- [Homepage](https://katycardetailing.shop/): Business, service, pricing, process, and contact information.
-- [Services](https://katycardetailing.shop/#services): Interior, exterior, and complete vehicle detailing options.
-- [Local service information](https://katycardetailing.shop/#local-detailing): How mobile detailing works in Katy.
-
-## Verified business facts
-- Business name: Katy Mobile Car Detailing Mobile Car Detailing Katy
-- Primary service area: Katy, Texas
+## Business facts
+- Business name: Katy Mobile Car Detailing
+- Address: 5722 1st St, Katy, TX 77493
 - Telephone: +1 956-300-4705
-- Service: Appointment-based mobile car detailing
+- Primary service area: Katy, TX (Old Katy, Cinco Ranch, Seven Meadows)
+- Prices (Nov 2026): Basic Detail $200 (interior), Premium Detail $250 (interior, steam and extraction), Exterior Wash add-on $50
 - Booking: https://katycardetailing.shop/scheduling
-- Google review profile: https://g.page/r/CSXVRn3EcAOqEBM/review
+- Google profile and reviews: https://www.google.com/maps?cid=12250759400595576101
 
-<!-- SEO-NEXT:START -->
-## Expanded pages
-- [Services](https://katycardetailing.shop/services/)
+## Core pages
+- [Home](https://katycardetailing.shop/): Services, pricing, process and FAQ
+- [Services](https://katycardetailing.shop/services/): Overview of all detailing services
 - [Interior Car Detailing](https://katycardetailing.shop/services/interior-car-detailing/)
 - [Exterior Car Detailing](https://katycardetailing.shop/services/exterior-car-detailing/)
 - [Mobile Car Wash](https://katycardetailing.shop/services/mobile-car-wash/)
 - [Headlight Restoration & Polishing](https://katycardetailing.shop/services/headlight-restoration/)
-- [About](https://katycardetailing.shop/about/)
-- [Contact](https://katycardetailing.shop/contact/)
-<!-- SEO-NEXT:END -->
+- [Locations](https://katycardetailing.shop/locations/): Katy, Old Katy, Cinco Ranch, Seven Meadows
+- [FAQ](https://katycardetailing.shop/faq/): Pricing, booking, timing, stains, weather
+- [Reviews](https://katycardetailing.shop/reviews/): Where to read and leave Google reviews
+- [Gallery](https://katycardetailing.shop/gallery/): Illustrative photos (stock, not customer vehicles)
+- [About](https://katycardetailing.shop/about/) and [Contact](https://katycardetailing.shop/contact/)
+
+## Guides
+- [How much does mobile car detailing cost in Katy, TX?](https://katycardetailing.shop/blog/mobile-car-detailing-cost-katy-tx/): What mobile car detailing costs in Katy, TX: our $200 and $250 interior details, the $50 exterior wash add-on, and what changes the price. Updated Nov 2026.
+- [How to choose a mobile car detailer in Katy, TX](https://katycardetailing.shop/blog/how-to-choose-a-mobile-car-detailer-katy/): Choosing a mobile car detailer in Katy, TX? Seven checks on reviews, pricing, scope, equipment, access and booking that separate good detailers from risky ones.
+- [7 signs your car interior needs a deep clean](https://katycardetailing.shop/blog/signs-your-car-interior-needs-a-deep-clean/): Seven signs your car interior needs a deep clean, from lingering odors and sticky surfaces to foggy glass and allergies, and what a Katy detailer does for each.
+- [How to protect your car's paint from Texas summer heat](https://katycardetailing.shop/blog/protect-car-paint-texas-summer-heat/): Texas sun, heat and humidity wear on paint, glass and trim. Practical steps Katy drivers can use to protect a car's finish, from washing to shade and wax.
+- [Mobile detailing vs automatic car wash](https://katycardetailing.shop/blog/mobile-detailing-vs-automatic-car-wash/): Mobile detailing or an automatic car wash? Compare cost, paint safety, thoroughness and convenience to pick the right option for your vehicle in Katy, TX.

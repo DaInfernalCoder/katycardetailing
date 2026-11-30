@@ -1,5 +1,37 @@
 {
-  "config": {},
+  "config": {
+    "headers": [
+      {
+        "source": "/(.*)",
+        "headers": [
+          {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self' https://formsubmit.co"
+          }
+        ]
+      }
+    ]
+  },
   "domains": [
     {
       "name": "www.katycardetailing.shop",
@@ -31,19 +63,39 @@
     }
   ],
   "files": [
+    "/.env.local",
     "/about/index.html",
     "/assets/detail-foam.jpg",
+    "/assets/detail-foam.webp",
     "/assets/detail-interior.jpg",
+    "/assets/detail-interior.webp",
     "/assets/favicon.svg",
     "/assets/hero-golden.jpg",
+    "/assets/hero-golden.webp",
     "/assets/logo.svg",
     "/assets/process-truck.jpg",
+    "/assets/process-truck.webp",
+    "/b7e41f0a9c3d4e5a8f1b2c6d7e9a0b34.txt",
+    "/blog/how-to-choose-a-mobile-car-detailer-katy/index.html",
+    "/blog/index.html",
+    "/blog/mobile-car-detailing-cost-katy-tx/index.html",
+    "/blog/mobile-detailing-vs-automatic-car-wash/index.html",
+    "/blog/protect-car-paint-texas-summer-heat/index.html",
+    "/blog/signs-your-car-interior-needs-a-deep-clean/index.html",
     "/contact/index.html",
+    "/faq/index.html",
+    "/gallery/index.html",
     "/index.html",
     "/llms.txt",
+    "/locations/cinco-ranch-katy-tx/index.html",
+    "/locations/index.html",
+    "/locations/katy-tx/index.html",
+    "/locations/old-katy-tx/index.html",
+    "/locations/seven-meadows-katy-tx/index.html",
     "/portfolio-components.css",
     "/portfolio-components.js",
     "/privacy-policy/index.html",
+    "/reviews/index.html",
     "/robots.txt",
     "/script.js",
     "/seo-pages.css",

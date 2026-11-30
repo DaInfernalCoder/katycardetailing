@@ -14,3 +14,14 @@ node_modules
 /scripts/preflight_site.py
 .github
 markdown.mjs
+/business-photos
+/cover-photos
+/storefront-photos
+/logo
+/GMB-INFO.txt
+/SOURCES.txt
+/Products and Services.md
+/Icon*
+/assets/Icon*
+/scripts/Icon*
+/.env*
