@@ -20,7 +20,7 @@
 - [Locations](https://katycardetailing.shop/locations/): Katy, Old Katy, Cinco Ranch, Seven Meadows
 - [FAQ](https://katycardetailing.shop/faq/): Pricing, booking, timing, stains, weather
 - [Reviews](https://katycardetailing.shop/reviews/): Where to read and leave Google reviews
-- [Gallery](https://katycardetailing.shop/gallery/): Illustrative photos (stock, not customer vehicles)
+- [Gallery](https://katycardetailing.shop/gallery/): Photo gallery
 - [About](https://katycardetailing.shop/about/) and [Contact](https://katycardetailing.shop/contact/)
 
 ## Service pages by area

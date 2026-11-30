@@ -1,0 +1,41 @@
+Prairie Gloss Mobile Detailing Katy Texas — GMB asset pack sources
+
+LOGO
+- Rendered locally from the site's own assets/logo.svg (original artwork, not stock).
+
+COVER PHOTOS (licensed Pexels, cropped to 16:9)
+- prairie-gloss-cover-1-prairie-road.jpg
+  https://www.pexels.com/photo/endless-open-road-through-prairie-landscape-29307263/
+- prairie-gloss-cover-2-golden-hour.jpg (also used on the live site as the hero image)
+  https://www.pexels.com/photo/a-black-car-driving-during-golden-hour-5914343/
+- prairie-gloss-cover-3-foam-wash.jpg (also used on the live site's exterior-refresh service card)
+  https://www.pexels.com/photo/luxury-car-in-foam-on-outdoor-wash-5693651/
+- prairie-gloss-cover-4-foam-action.jpg
+  https://www.pexels.com/photo/man-spraying-and-cleaning-car-20051469/
+
+BUSINESS PHOTOS (licensed Pexels)
+- prairie-gloss-business-1-waxing.jpg
+  https://www.pexels.com/photo/person-waxing-a-car-6026083/
+- prairie-gloss-business-2-detail-spray.jpg
+  https://www.pexels.com/photo/close-up-photo-of-cleaning-of-car-7154632/
+- prairie-gloss-business-3-interior.jpg (also used on the live site's interior-reset service card)
+  https://www.pexels.com/photo/car-interior-9145477/
+- prairie-gloss-business-4-glass-droplets.jpg
+  https://www.pexels.com/photo/water-droplets-on-car-glass-window-13620392/
+
+License: https://www.pexels.com/license/ (free to use, no attribution required).
+
+Limitation: all photos are licensed stock imagery shown for service context. None of
+these depict Prairie Gloss's own employees, vehicles, or completed jobs.
+
+Screening note: several candidate cover and business stock photos were rejected during
+selection because they showed a visible foreign license plate, an out-of-state
+(California) plate, or an irrelevant third-party badge. The separately requested
+storefront photo below intentionally shows a premium vehicle marque.
+
+Storefront photo
+- storefront-photos/storefront-01-premium-car.jpg — polished white Rolls-Royce
+- Creator: Ivan Vi
+- Source: https://www.pexels.com/photo/front-of-a-white-rolls-royce-against-a-blue-sky-26161350/
+- License: https://www.pexels.com/license/
+- Use note: Licensed stock imagery for premium vehicle-care context; not Prairie Gloss staff, a customer vehicle, or completed Prairie Gloss work.

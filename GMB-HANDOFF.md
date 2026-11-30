@@ -77,3 +77,7 @@ variant) from the make-gmb skill folder to confirm HTTPS and content over the re
 Wait for `.shop` nameserver propagation, then re-run `vercel domains verify` for both
 hosts and `scripts/check_live.py` to confirm HTTPS + content over katycardetailing.shop.
 That's the only remaining step before this section can be deleted per CLAUDE.md.
+
+## October 25 approved domain migration
+
+Owner approved `katycardetailing.shop` as the directly hosted primary website and permanent redirects from `prairiegloss.shop` and its www alias. Registration verified: one year, high privacy, auto-renew off. Migration commit pushed and Vercel production READY; canonicals, schema URLs, sitemaps, robots and local website records updated. DNS is being connected through Spaceship A/CNAME records while retaining nameservers. Final HTTPS/route/redirect verification is recorded centrally in `_GMB Operations/exact-match-domains/live-verification.json`; do not assume forwarding is complete without its per-domain result. Preserve business name, phone, address, Google profile and review state.
